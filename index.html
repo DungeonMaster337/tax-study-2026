@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Налоги и налогообложение · Конспект и тренажёр</title>
+<style>
+:root{color-scheme:light;--paper:#f8f5ed;--card:#fffef9;--ink:#252820;--muted:#555b4c;--line:#dcd9cd;--accent:#234b35;--tint:#e7eee3;--warn:#7c3525}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+header{border-top:7px solid var(--accent);border-bottom:1px solid var(--line)}
+.wrap{width:min(100% - 32px,960px);margin:auto}
+header .wrap{padding:29px 0 25px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.16}
+h1{font-size:clamp(32px,6vw,58px);letter-spacing:-.04em;margin:5px 0 12px}
+h2{font-size:clamp(27px,4vw,36px);letter-spacing:-.025em}
+h3{font-size:23px}
+.sub,small,.meta{color:var(--muted)}
+small,.meta{font-size:14px}
+nav{display:flex;gap:6px;padding:10px 0}
+.navbar{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)}
+button,select,input{font:inherit}
+button,select{min-height:44px;border-radius:8px;padding:8px 13px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+button{cursor:pointer}
+button:hover{border-color:var(--accent)}
+nav button{flex:1;padding-inline:4px;font-weight:650}
+.active,.primary{background:var(--accent);border-color:var(--accent);color:white}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #a36432;outline-offset:3px}
+main{padding:24px 0 44px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(15px,4vw,24px);margin:16px 0}
+.progress{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+progress{width:100%;height:10px;accent-color:var(--accent)}
+.tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:18px 0}
+label{display:grid;gap:4px;font-weight:600;font-size:15px}
+input[type=search]{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--card);padding:8px 12px;color:var(--ink);font-size:16px;width:100%}
+select{width:100%;font-size:16px}
+.group{margin:23px 0 10px}
+details.topic{background:var(--card);border:1px solid var(--line);border-radius:9px;margin:7px 0}
+summary{cursor:pointer;padding:12px 15px;min-height:45px;font-weight:680}
+summary small{display:block;padding-left:17px;font-weight:400}
+details[open]>summary{border-bottom:1px solid var(--line)}
+.inside{padding:12px 16px 16px}
+dl{margin:0}
+dt{font-weight:700;margin-top:11px}
+dd{margin:3px 0 10px}
+a{color:var(--accent)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.row button{flex:1 1 auto}
+.question{margin:14px 0;font-size:clamp(21px,4vw,31px);line-height:1.22}
+.answer{padding:12px 14px;background:var(--tint);border-left:4px solid var(--accent);margin:12px 0}
+.options{display:grid;gap:8px}
+.options button{text-align:left;line-height:1.35}
+.options .correct{background:var(--tint);border-color:var(--accent)}
+.options .wrong{background:#f8e5de;border-color:var(--warn)}
+.options button:disabled{cursor:default;opacity:1}
+.feedback{margin:12px 0}
+.feedback strong{display:block}
+.more{margin-top:8px}
+.source img{display:block;max-width:100%;max-height:80vh;margin:14px auto;object-fit:contain}
+footer{border-top:1px solid var(--line);padding:16px 0 26px}
+[hidden],.print-only{display:none!important}
+@media(max-width:520px){.tools{grid-template-columns:1fr}.wrap{width:calc(100% - 26px)}header .wrap{padding:19px 0 17px}main{padding-top:16px}}
+@media print{
+ @page{size:A5;margin:10mm 11mm;@bottom-center{content:counter(page);font:9pt system-ui;color:#555b4c}}
+ body{font-size:11pt;background:white;line-height:1.28}
+ body>:not(.print-only){display:none!important}
+ .print-only{display:block!important}
+ .print-only h1{font-size:27pt}
+ .print-only h2{font-size:20pt;margin-top:13pt;break-after:avoid}
+ .print-only h3{font-size:15pt;margin-top:13pt;break-after:avoid}
+ .print-only li{margin-bottom:4pt}
+ .print-only p{margin:5pt 0}
+ .print-only dt{margin-top:6pt;break-after:avoid}
+ .print-only ol,.print-only ul{padding-left:20px}.print-only .print-hint{break-after:avoid}.print-only .question-list{font-size:10.5pt;line-height:1.2}.print-only .question-list li{margin-bottom:3pt}
+ .new-page{break-before:page}
+ .item{break-inside:avoid}
+}
+</style>
+<header><div class="wrap">
+<small>Конспект и тренажёр</small>
+<h1>Налоги и налогообложение</h1>
+<p class="sub">Прочитай тему, ответь на карточки по памяти и пройди тест.</p>
+</div></header>
+<div class="navbar"><nav class="wrap" aria-label="Режим занятий">
+<button data-mode="read" aria-current="page" class="active">Конспект</button>
+<button data-mode="cards">Карточки</button>
+<button data-mode="test">Тест</button>
+</nav></div>
+<main class="wrap" id="main">
+<div class="progress"><strong id="progressLabel">Карточки в работе</strong><small id="device">Отметки хранятся в этом браузере</small></div>
+<progress id="progress" aria-label="Выученные карточки"></progress>
+<div class="tools">
+<label>Раздел<select id="group"></select></label>
+<label id="filterLabel">Поиск по конспекту<input id="filter" type="search" placeholder="Например, НДС или 28 марта"></label>
+<label id="repeatLabel" hidden>Набор карточек<select id="repeat"><option value="all">Все карточки</option><option value="again">На повторение</option><option value="new">Не выучены</option></select></label>
+</div>
+<section id="read" aria-label="Конспект"><div id="topics"></div>
+<details class="topic"><summary>Что уточнено по записям</summary><div id="corrections" class="inside"></div></details>
+<details class="topic"><summary>Источники ФНС</summary><div id="sources" class="inside"></div></details>
+</section>
+<section id="cards" aria-label="Карточки" hidden></section>
+<section id="test" aria-label="Тест" hidden></section>
+<noscript><div class="panel">Для карточек и теста открой HTML в браузере с поддержкой JavaScript. В PDF доступны конспект, задания и ответы.</div></noscript>
+</main>
+<footer><div class="wrap"><small>Правила и ставки рассчитаны на 2026 год. Сроки приведены по общим правилам. При выходном срок переносится по НК РФ. Регион, льготы и специальные случаи могут менять расчёт.</small></div></footer>
+<article id="print" class="print-only"></article>
+<script>
+const notes = "НДС|Налоги|1,6|22% · квартал · три платежа\nКто и за что|Организации и ИП ведут расчёт при облагаемой реализации товаров, работ, услуг и в других случаях, например при ввозе. База при обычной реализации обычно определяется по стоимости реализации без НДС. «Добавленная стоимость» из таблицы объясняет название налога.\nСтавки|Основная ставка в 2026 году 22%, для отдельных товаров действует 10%, для экспорта и некоторых других операций при выполнении условий 0%. На УСН могут применяться специальные ставки НДС 5% и 7%.\nСроки|Декларация обычно до 25-го числа месяца после квартала. Налог обычно платят равными долями до 28-го числа каждого из трёх месяцев после квартала. В учебном примере 90 000 ₽ делятся на три платежа по 30 000 ₽.\n?Как платят 90 000 ₽ НДС по общему правилу после квартала?|По 30 000 ₽ в каждом из трёх следующих месяцев|90 000 ₽ одним платежом 25-го числа|По 45 000 ₽ в течение двух месяцев\n?В какой месяц подают декларацию за I квартал?|В апреле, базовый срок 25-е число|В марте, базовый срок 28-е число|В июне, после третьего платежа\n?Какая основная ставка НДС действует в 2026 году?|22%|20%|25%\n\nНДФЛ|Налоги|1|13 → 15 → 18 → 20 → 22%\nКто и за что|Резиденты РФ платят с облагаемых доходов из РФ и из-за рубежа, нерезиденты обычно с доходов от источников в РФ. База выражается в деньгах и зависит от вида дохода. Зарплатный НДФЛ обычно удерживает налоговый агент.\nШкала основной базы|13% до 2,4 млн ₽, затем 15% на часть до 5 млн, 18% до 20 млн, 20% до 50 млн и 22% на превышение 50 млн. Для отдельных доходов действуют особые правила и ставки, в том числе 9%, 30%, 35% в установленных случаях.\nСроки|Период: календарный год. Если физлицо обязано само декларировать обычный доход, 3-НДФЛ подают до 30 апреля, налог платят до 15 июля следующего года. У налоговых агентов свой график перечисления, 25 февраля относится к годовому 6-НДФЛ.\n?Как считать налог при основной базе 3 млн ₽?|13% с 2,4 млн и 15% с 600 тыс., всего 402 тыс. ₽|15% со всех 3 млн ₽|13% со всех 3 млн ₽\n?Как различить 30 апреля и 15 июля?|30 апреля декларация, 15 июля платёж при самостоятельном декларировании|30 апреля платёж, 15 июля декларация|Это даты трёх платежей НДС\n?С какой части основной базы применяют 22%?|С части сверх 50 млн ₽|Со всей базы при первом превышении 2,4 млн ₽|С части сверх 20 млн ₽\n\nВодный налог|Ресурсы и сборы|1|База меняется вместе с видом водопользования\nКто и за что|Организации и физлица при облагаемом водопользовании по правилам главы 25.2 НК РФ. Четыре объекта в записи: забор воды, использование акватории, гидроэнергетика без забора воды, сплав древесины в плотах и кошелях.\nНалоговая база|Соответственно объём воды, площадь акватории, объём произведённой электроэнергии, объём древесины в тысячах кубометров, умноженный на расстояние сплава в километрах и делённый на 100. Для забора воды ставка обычно задаётся за 1 000 м³.\nСтавки и сроки|Ставка зависит от вида и условий водопользования. Для водоснабжения населения в 2026 году 355 ₽ за 1 000 м³ после индексации. Период: квартал. Декларация до 25-го, уплата до 28-го числа следующего месяца.\n?Какая база при гидроэнергетике без забора воды?|Количество произведённой электроэнергии|Мощность двигателя|Стоимость добытого сырья\n?Какой порядок «25 и 28» у водного налога?|Декларация и платёж в месяце после квартала|Два платежа в последний месяц года|Два срока после каждого месяца\n\nТранспортный налог|Имущество|2|Регистрация · мощность · год\nКто и за что|Платит тот, на кого зарегистрировано облагаемое транспортное средство. Примеры: автомобиль и мотоцикл. Для машины база обычно мощность в лошадиных силах. Для других видов транспорта возможны тяга, валовая вместимость или единица транспорта.\nСтавки и сроки|Ставки устанавливает регион в рамках НК РФ. Период: год. ФНС рассчитывает налог физлицу, срок уплаты обычно 1 декабря следующего года. Организация рассчитывает налог сама, годовой срок обычно 28 февраля следующего года. Авансы зависят от регионального закона.\n?Автомобиль зарегистрирован на Анну, ездит Игорь. Кто плательщик?|Анна, на неё зарегистрирована машина|Игорь, он чаще ездит|Оба, по половине налога\n?От чего обычно считают налог на автомобиль?|От мощности двигателя в лошадиных силах|От кадастровой стоимости|От выручки владельца\n\nЗемельный налог|Имущество|2|Участок · кадастр · год\nКто и за что|Налог за облагаемый участок платят обладатели права собственности, постоянного бессрочного пользования или пожизненного наследуемого владения. При аренде плательщиком земельного налога арендатор по этому основанию не становится.\nБаза, ставки, сроки|База: кадастровая стоимость. Ставку определяет муниципалитет. Ориентиры НК РФ: до 0,3% для льготных категорий участков с оговорками, до 1,5% для остальных. Годовой налог обычно до 28 февраля у организаций и до 1 декабря у физлиц в следующем году.\n?Что берут за базу земельного налога?|Кадастровую стоимость участка|Арендную плату за год|Среднегодовую стоимость оборудования\n?Кто из названных обычно платит земельный налог?|Собственник облагаемого участка|Арендатор только в силу договора аренды|Любой работник на участке\n\nИмущество организаций|Имущество|2,6|Кадастровая или среднегодовая стоимость\nОбъект и база|Облагаемая недвижимость организации. База обычно среднегодовая стоимость, для установленных законом объектов применяется кадастровая (например, для ряда торговых и административно-деловых объектов при выполнении условий).\nФормула|Среднегодовая стоимость = (остаточная стоимость на 1 января + на 1 февраля + … + на 1 декабря + на 31 декабря) ÷ 13. Так получается 12 первых чисел месяцев и остаток на последний день года.\nСтавки и сроки|Ставки региональные. Основной предел 2,2%, для кадастровых объектов обычно до 2%, а для кадастровых объектов дороже 300 млн ₽ до 2,5%. Период: год. Годовая декларация обычно до 25 февраля, налог до 28 февраля. Кадастровые объекты российских организаций обычно не включаются в декларацию.\n?Почему в годовой формуле делят на 13?|12 значений на начало месяцев плюс остаток на 31 декабря|В году 13 налоговых месяцев|Потому что ставка равна 13%\n?Сумма 13 остатков составила 26 млн ₽. Чему равна среднегодовая стоимость?|2 млн ₽|13 млн ₽|26 млн ₽\n?Какие две базы возможны для налога на имущество организаций?|Среднегодовая и кадастровая стоимость|Прибыль и выручка|Стоимость земли и мощность автомобиля\n\nИмущество физических лиц|Имущество|2,3|Недвижимость · кадастр · 1 декабря\nКто и за что|Физлицо, которому принадлежит облагаемая недвижимость. Примеры: квартира, комната, жилой дом, гараж, машино-место, объект незавершённого строительства.\nСтавки и сроки|База: кадастровая стоимость с учётом применимых вычетов. Базовые ориентиры НК РФ: 0,1% для жилья и ряда других объектов, 0,5% для прочих, 2% для отдельных объектов из специальных категорий, 2,5% для объектов дороже 300 млн ₽ с установленными исключениями. Конкретная ставка зависит от местных правил и категории. ФНС считает налог за год, уплата обычно до 1 декабря следующего года.\n?Кто рассчитывает налог на квартиру физлица?|ФНС|Работодатель собственника|Управляющая компания\n?Какой обычный срок уплаты за предыдущий год?|Не позднее 1 декабря|Не позднее 28 февраля|Не позднее 15 июля\n\nТуристический налог|Ресурсы и сборы|3|Временное проживание · квартал · минимум 100 ₽\nКто и за что|Плательщик оказывает услуги временного проживания в средстве размещения, отвечающем условиям закона, на территории, где налог введён. База: стоимость услуги проживания без НДС и туристического налога с учётом правил по льготным категориям.\nСтавки и сроки|Федеральные пределы ставки: 1% в 2025, 2% в 2026, 3% в 2027, 4% в 2028, 5% с 2029. Конкретную ставку и льготы определяют местные правила. При обычном облагаемом проживании сравнивают расчёт по ставке с минимумом 100 ₽ за сутки и берут большее. Период: квартал. Декларация до 25-го, оплата до 28-го числа следующего месяца.\n?Кто плательщик при облагаемой гостиничной услуге?|Лицо, оказывающее услугу размещения|Гость как самостоятельный плательщик перед ФНС|Туроператор при любой поездке\n?Три облагаемых дня, платёж по ставке 240 ₽. Сколько по правилу минимума?|300 ₽|240 ₽|100 ₽\n?Какой федеральный предел ставки туристического налога в 2026 году?|2%|1%|5%\n\nТорговый сбор|Ресурсы и сборы|3|Торговый объект · квартал\nКто и за что|Организации и ИП, использующие имущество для торговли там, где сбор введён. Пример из правил ФНС: Москва. Достаточно использовать объект для соответствующей торговли хотя бы раз за квартал. Для деятельности на ПСН и ЕСХН по соответствующим объектам есть освобождение.\nРасчёт и срок|Расчёт по каждому объекту: местная ставка × физический показатель, например площадь торгового зала. Для отдельных видов торговли ставка задаётся на объект. Уплата до 28-го числа месяца после квартала.\n?Что запускает обложение торговым сбором?|Использование объекта для облагаемой торговли хотя бы один раз за квартал|Только торговля каждый день целый квартал|Только превышение лимита выручки УСН\n?Как часто платят торговый сбор по общему правилу?|Ежеквартально|Ежегодно|После каждой продажи\n\nАкцизы|Налоги|4|Подакцизный товар · операция · месяц\nКто и за что|Организации, ИП и лица при ввозе, если совершают облагаемую операцию. Примеры товаров: спирт и алкоголь, табачные изделия, некоторые автомобили и нефтепродукты. Примеры операций: реализация произведённого подакцизного товара и ввоз.\nБаза и ставки|База зависит от операции и вида ставки. Это может быть объём в натуральных единицах, стоимость или оба показателя при комбинированной ставке. Ставки берут по виду товара и году из ст. 193 НК РФ. Для запоминания: твёрдая ставка в рублях за единицу, комбинированная включает твёрдую и процентную части.\nСроки|Период: календарный месяц. Для общего случая декларация до 25-го, уплата до 28-го числа следующего месяца. По отдельным операциям и товарам есть особые сроки.\n?Что означает комбинированная ставка акциза?|Фиксированная сумма на единицу плюс процент от стоимостной базы|Только процент от выручки|Только фиксированная сумма за месяц\n?Какой налоговый период у акцизов?|Календарный месяц|Квартал|Календарный год\n\nНалог на прибыль организаций|Налоги|4|Доходы минус расходы · 25%\nКто и за что|Организации, подпадающие под главу 25 НК РФ, платят с налогооблагаемой прибыли. В простом примере база равна учитываемым доходам минус признаваемые расходы. Доходы и расходы берут по правилам НК РФ, а не просто по движениям на счёте.\nСтавки|Основная ставка в 2026 году 25%: 8% в федеральный бюджет, 17% в региональный. Для отдельных доходов и категорий действуют специальные ставки, например для дивидендов.\nСроки|Период: год. Типичные отчётные периоды: I квартал, полугодие, девять месяцев. При расчёте из фактической прибыли отчётные периоды нарастают по месяцам. Годовая декларация обычно до 25 марта, платёж до 28 марта. Авансы бывают квартальные и ежемесячные в зависимости от порядка расчёта.\n?Доходы 5 млн ₽, признаваемые расходы 3 млн ₽. Каков налог по ставке 25%?|500 тыс. ₽|1,25 млн ₽|750 тыс. ₽\n?Как делится общая ставка 25% в 2026 году?|8% в федеральный и 17% в региональный бюджет|17% в федеральный и 8% в региональный бюджет|5% в федеральный и 20% в региональный бюджет\n\nСбор за объекты животного мира|Ресурсы и сборы|5|Разрешение · количество животных · разовый платёж\nКто и за что|Плательщики: организации и физлица, включая ИП, получающие разрешение на добычу охотничьих ресурсов. Расчёт ведут по количеству объектов и ставке за животное соответствующего вида. В тетради приведён овцебык.\nСроки|Сбор платят при получении разрешения. Организации и ИП представляют сведения о полученных разрешениях и сумме сбора в налоговую в течение 10 дней с даты получения разрешения.\n?Когда в общем случае платят сбор за животный мир?|При получении разрешения|Тремя долями после квартала|До 1 декабря следующего года\n\nСбор за водные биоресурсы|Ресурсы и сборы|5|Вылов · разрешение · взносы\nКто и за что|Плательщики: организации и физлица, включая ИП, получающие разрешение на добычу водных биоресурсов. Ставка зависит от вида ресурса и района добычи. В расчёте используют объём по разрешению и ставку в соответствующей единице.\nСроки|Разовый взнос 10% при получении разрешения. Регулярные взносы платят равными долями до 28-го числа ежемесячно со следующего месяца. Для предусмотренных законом случаев есть отдельный единовременный взнос после окончания срока разрешения. Организации и ИП подают сведения о разрешении в течение 10 дней.\n?Чем этот сбор отличается от водного налога?|Сбор связан с разрешённым выловом биоресурсов|Он начисляется на забор воды для населения|Это второе название водного налога\n?Сколько составляет разовый взнос?|10% исчисленной суммы сбора|Вся сумма сбора|28% исчисленной суммы сбора\n\nНДПИ|Ресурсы и сборы|6,7,8|Добыча · количество или стоимость · месяц\nКто и за что|Налог на добычу полезных ископаемых платят организации и ИП, признанные пользователями недр. Постановка на учёт обычно в течение 30 календарных дней с госрегистрации лицензии. Объектом могут быть ископаемые, добытые из недр, или извлечённые из отходов при установленных условиях.\nБаза и ставки|База определяется отдельно по виду ископаемого: количество для предусмотренного перечня, в том числе для нефти и газа по общему правилу, или стоимость в остальных случаях. Ставки и коэффициенты зависят от вида ресурса. Примеры нулевой ставки: нормативные потери, попутный газ. Примеры необлагаемых объектов: метан угольных пластов и отдельные общераспространённые ресурсы для личного потребления ИП при соблюдении условий.\nСроки|Налог рассчитывает плательщик каждый месяц. Декларация до 25-го, уплата до 28-го числа следующего месяца.\n?Какая база обычно применяется при добыче нефти и газа?|Количество в натуральном выражении|Кадастровая стоимость месторождения|Число работников\n?Что из перечисленного является примером нулевой ставки, упомянутым в записи?|Нормативные потери|Любая добытая нефть|Любой природный газ\n?Какой налоговый период НДПИ?|Календарный месяц|Квартал|Год\n\nНалог на игорный бизнес|Налоги|8,9|Стол 250 000 ₽ · автомат 15 000 ₽ · ставки минус выигрыши 7%\nКто и за что|Организаторы азартных игр. С 2026 года налог федеральный. Для казино и залов автоматов в игорных зонах объектами служат игровой стол и игровой автомат. Для букмекеров и тотализаторов база равна принятым ставкам за вычетом выигрышей по правилам НК РФ.\nСтавки и сроки|250 000 ₽ за игровой стол с одним игровым полем, 15 000 ₽ за автомат, 7% от базы для букмекеров и тотализаторов. Период: месяц. Декларация до 25-го, уплата до 28-го числа следующего месяца.\n?Букмекер принял 10 млн ₽ ставок и выплатил 8 млн ₽ учитываемых выигрышей. Каков налог?|140 тыс. ₽|700 тыс. ₽|560 тыс. ₽\n?У казино один стол с одним полем и два автомата. Каков налог?|280 тыс. ₽|250 тыс. ₽|530 тыс. ₽\n\nПСН|Спецрежимы|9,10|Патент · ИП · потенциальный доход\nКто может применять|Только ИП по видам деятельности из регионального перечня, средняя численность работников не выше 15. Есть ограничения по деятельности, в том числе по отдельным видам торговли и деятельности по договору простого товарищества. Лимит доходов для ПСН в 2026 году 20 млн ₽. ПСН можно совмещать с УСН по правилам раздельного учёта.\nКак оформить и считать|Патент выдают минимум на месяц и в пределах календарного года. Заявление обычно подают минимум за 10 рабочих дней до начала применения. База: потенциально возможный годовой доход по виду деятельности. Базовая ставка 6%, сумма учитывает срок патента. Ведут книгу учёта доходов, декларацию по ПСН не подают. Снятие с учёта при истечении патента обычно в течение пяти дней.\nКак платить|Для патента короче шести месяцев вся сумма к окончанию срока. Для патента от шести месяцев: 1/3 в течение 90 календарных дней с начала, 2/3 к окончанию. Если окончание приходится на 31 декабря, платёж не позднее 28 декабря.\n?От какого дохода считают стоимость патента?|От потенциально возможного дохода по виду деятельности с учётом срока|От фактической выручки за каждый день|От фактической прибыли по итогам года\n?Как платят за патент на восемь месяцев?|1/3 в течение 90 дней с начала и 2/3 к окончанию с учётом специального срока в декабре|Вся сумма после окончания патента|1/3 в последний день, остальные платежи в следующем году\n?Кто может применять ПСН?|ИП по разрешённым видам деятельности при выполнении условий|Любая организация с выручкой до 20 млн ₽|Только физлица без регистрации ИП\n\nУСН|Спецрежимы|11,12|«Доходы» 6% · «Доходы минус расходы» 15%\nКто может применять|Организации и ИП при выполнении условий. В 2026 году: численность до 130 работников, доход для применения до 490,5 млн ₽, остаточная стоимость основных средств в рамках лимита 218 млн ₽. У организаций в общем случае нет филиалов, участие других организаций не более 25%. Лимит дохода организации за 9 месяцев 2026 для перехода с 2027 года 367,875 млн ₽.\nОбъект и НДС|Выбирают доходы или доходы за вычетом расходов. Базовые ставки 6% и 15% соответственно, региональные правила могут различаться. УСН и НДС проверяют отдельно: ориентир для освобождения от НДС в 2026 году 20 млн ₽ при соблюдении условий.\nСроки|Действующий бизнес обычно переходит с нового года. Авансы до 28-го числа месяца после I квартала, полугодия и девяти месяцев. За год организация подаёт декларацию до 25 марта и платит до 28 марта. ИП подаёт до 25 апреля и платит до 28 апреля.\n?Какие базовые ставки привязаны к объектам УСН?|6% с доходов, 15% с доходов за вычетом расходов|15% с доходов, 6% с доходов за вычетом расходов|4% и 6% в зависимости от клиента\n?В каком месяце ИП сдаёт годовую декларацию и платит налог?|В апреле следующего года|В марте следующего года|В июле следующего года\n?Каков лимит доходов для применения УСН в 2026 году с учётом индексации?|490,5 млн ₽|450 млн ₽|20 млн ₽\n\nЕСХН|Спецрежимы|12,13|Сельхоздоход ≥ 70% · доходы минус расходы · 6%\nКто может применять|Организации и ИП, соответствующие условиям для сельхозтоваропроизводителей. Обычно доля профильного дохода не ниже 70%. Примеры: растениеводство и животноводство. Для перехода действующего бизнеса со следующего года уведомление обычно до 31 декабря.\nРасчёт|Базовая ставка 6% на доходы за вычетом расходов. Плательщики ЕСХН также платят НДС, если не пользуются освобождением. Производство подакцизных товаров в общем случае ограничено, но для отдельных товаров из собственного винограда предусмотрены исключения.\nСроки|Отчётный период: полугодие, налоговый: год. Аванс до 28 июля. Декларация до 25 марта, годовой платёж до 28 марта следующего года.\n?Какая минимальная доля профильного дохода по общему правилу?|70%|50%|15%\n?Доходы 2 млн ₽, расходы 1,5 млн ₽. Какой ЕСХН при 6%?|30 тыс. ₽|120 тыс. ₽|90 тыс. ₽\n?Какой отчётный период по ЕСХН?|Полугодие|Квартал|Месяц\n\nНПД|Спецрежимы|14|Самозанятость: 4% от физлиц, 6% от компаний и ИП\nКто может применять|Физлица и ИП без работников по трудовым договорам, если деятельность разрешена и доходы на НПД не выше 2,4 млн ₽ за календарный год. Ограничения перечислены в ст. 4 и 6 закона № 422-ФЗ. Например, режим не подходит для перепродажи покупных товаров.\nКак считать и платить|Ставка зависит от клиента: 4% с доходов от физлиц, 6% с доходов от организаций и ИП. Чеки формируют через «Мой налог». ФНС рассчитывает сумму с учётом вычета и уведомляет не позднее 12-го числа следующего месяца. Налог платят до 28-го, декларации нет.\n?Самозанятый выполнил заказ организации. Какую ставку применяют до учёта вычета?|6%|4%|13%\n?Как различить даты 12 и 28 по НПД?|До 12-го уведомление от ФНС, до 28-го уплата|До 12-го уплата, до 28-го декларация|Это две равные доли налога\n?От кого доход облагается по ставке 4% до учёта вычета?|От клиента-физлица|От клиента-организации|От любого клиента компании и физлица одинаково по 4%";
+const correctionText = [
+  'УСН. В тетради записаны 450 млн и 200 млн ₽, а для перехода 337,5 млн ₽. Это значения без индексации. Для 2026 года применяются 490,5 млн и 218 млн ₽, для перехода с 2027 года по доходу за девять месяцев 2026 года используется 367,875 млн ₽.',
+  'ПСН. Допускается совмещение с УСН. Для длинного патента платёж делится на 1/3 и 2/3 с разными сроками. Лимит 20 млн ₽ указан для 2026 года.',
+  'НДПИ. Для нефти и природного газа обычно считают объём добычи. Фраза в скобках на фото 7 стоит рядом со стоимостной базой, поэтому её уточнили.',
+  'ЕСХН. Для отдельных товаров из собственного винограда есть исключения из общего запрета на производство подакцизной продукции.',
+  'НПД. Ставка определяется тем, кто платит самозанятому. Физлицо как покупатель даёт 4%, компания или ИП как покупатель дают 6%.',
+  'Водный налог. 258 ₽ за тысячу кубометров из записи заменены на 355 ₽ для водоснабжения населения в 2026 году.',
+  'Акцизы, имущество и ресурсные сборы. Частные ставки зависят от года, региона, вида товара или ресурса. В конспекте приведён принцип расчёта.'
+];
+const sourceLinks = [
+['ФНС · Налоги 2026','https://www.nalog.gov.ru/new2026/'],
+['ФНС · Налог на добавленную стоимость','https://www.nalog.gov.ru/rn77/taxation/taxes/nds/'],
+['ФНС · НДФЛ и прогрессивная шкала','https://www.nalog.gov.ru/rn64/news/activities_fts/16639359/'],
+['ФНС · Водный налог','https://www.nalog.gov.ru/rn28/news/tax_doc_news/16629115/'],
+['ФНС · Ставки и льготы по имущественным налогам','https://www.nalog.gov.ru/rn77/service/tax/'],
+['ФНС · Налог на имущество организаций','https://www.nalog.gov.ru/rn77/yul/organization_pays_taxes/tax_property/'],
+['ФНС · Туристический налог в Санкт-Петербурге','https://www.nalog.gov.ru/rn78/taxation/taxes/tourist_tax/'],
+['ФНС · Торговый сбор','https://www.nalog.gov.ru/rn77/taxation/shopcoll/'],
+['ФНС · Акцизы','https://www.nalog.gov.ru/rn77/taxation/taxes/akciz/'],
+['ФНС · Налог на прибыль','https://www.nalog.gov.ru/rn77/taxation/taxes/profitul/'],
+['ФНС · Водные биоресурсы','https://www.nalog.gov.ru/rn71/taxation/taxes/vbo/'],
+['ФНС · НДПИ','https://www.nalog.gov.ru/rn77/taxation/taxes/ndpi/'],
+['ФНС · Налог на игорный бизнес','https://www.nalog.gov.ru/rn07/taxation/taxes/gambling_tax/'],
+['ФНС · ПСН','https://www.nalog.gov.ru/rn77/ip/ip_pay_taxes/patent/'],
+['ФНС · Лимиты УСН','https://www.nalog.gov.ru/rn25/news/activities_fts/16589434/'],
+['ФНС · НДС на УСН','https://www.nalog.gov.ru/rn77/taxation/taxes/nds_usn/'],
+['ФНС · ЕСХН','https://www.nalog.gov.ru/rn77/ip/ip_pay_taxes/esn/'],
+['ФНС · НПД','https://npd.nalog.ru/']
+];
+const groups = ['Налоги','Имущество','Ресурсы и сборы','Спецрежимы'];
+const topics = notes.trim().split('\n\n').map((block,index)=>{
+  const [header,...lines] = block.split('\n');
+  const [title,group,photos,hint] = header.split('|');
+  const facts = lines.filter(line=>!line.startsWith('?')).map(line=>line.split('|'));
+  const questions = lines.filter(line=>line.startsWith('?')).map((line,i)=>{
+    const [question,...options] = line.slice(1).split('|');
+    return {id:index+'-'+i,topic:index,question,options};
+  });
+  return {index,title,group,photos,hint,facts,questions};
+});
+const all = topics.flatMap(topic=>topic.questions);
+const storageKey = 'tax-study-2026-cards';
+const testKey = 'tax-study-2026-test';
+const viewKey = 'tax-study-2026-view';
+let marks = {};
+let storageWorks = true;
+try {
+  const saved = JSON.parse(localStorage.getItem(storageKey) || '{}');
+  if (saved && typeof saved === 'object') marks = saved;
+} catch { storageWorks = false; }
+
+const $ = id=>document.getElementById(id);
+const modeButtons = [...document.querySelectorAll('[data-mode]')];
+let mode = 'read';
+let cardQueue = [];
+let cardIndex = 0;
+let shown = false;
+let testRun = null;
+
+function storeValue(key,value){
+  try{localStorage.setItem(key,JSON.stringify(value));}
+  catch{storageWorks=false;}
+}
+function restoreTest(){
+  try{
+    const saved=JSON.parse(localStorage.getItem(testKey) || 'null');
+    if(!saved || !Array.isArray(saved.items) || !saved.items.length || !Array.isArray(saved.missed)) return null;
+    const byId=new Map(all.map(q=>[q.id,q]));
+    const items=saved.items.map(id=>byId.get(id));
+    const missed=saved.missed.map(id=>byId.get(id));
+    const index=saved.index;
+    if(items.includes(undefined) || missed.includes(undefined) ||
+      !Number.isInteger(index) || index<0 || index>items.length) return null;
+    const q=items[index];
+    const options=q && Array.isArray(saved.options) && saved.options.length===q.options.length &&
+      q.options.every(option=>saved.options.includes(option)) ? saved.options : null;
+    const choice=options?.includes(saved.choice)?saved.choice:null;
+    return {items,index,missed,choice,options};
+  }catch{return null;}
+}
+function saveTest(){
+  storeValue(testKey,testRun?{
+    items:testRun.items.map(q=>q.id),index:testRun.index,missed:testRun.missed.map(q=>q.id),
+    choice:testRun.choice,options:testRun.options
+  }:null);
+}
+const esc = text=>String(text).replace(/[&<>"']/g,char=>({
+  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+})[char]);
+const shuffled = values=>{
+  const result = [...values];
+  for (let i=result.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));
+    [result[i],result[j]]=[result[j],result[i]];
+  }
+  return result;
+};
+const selectedTopics = ()=>topics.filter(topic=>!$('group').value || topic.group===$('group').value);
+const sourceMarkup = ()=>'<ul>'+sourceLinks.map(([name,url])=>'<li><a href="'+url+'">'+esc(name)+'</a></li>').join('')+'</ul>';
+const correctionMarkup = ()=>'<ul>'+correctionText.map(line=>'<li>'+esc(line)+'</li>').join('')+'</ul>';
+const factsMarkup = topic=>'<dl>'+topic.facts.map(([label,body])=>'<div class="item"><dt>'+esc(label)+'</dt><dd>'+esc(body)+'</dd></div>').join('')+'</dl>';
+
+function progress(){
+  const known = all.filter(q=>marks[q.id]==='known').length;
+  $('progress').max=all.length;
+  $('progress').value=known;
+  $('progressLabel').textContent='Выучено '+known+' из '+all.length+' карточек';
+  $('device').textContent=storageWorks?'Отметки хранятся в этом браузере':'Отметки доступны до закрытия страницы';
+}
+
+function renderNotes(){
+  const filter=$('filter').value.trim().toLocaleLowerCase('ru');
+  const matched=selectedTopics().filter(topic=>
+    [topic.title,topic.hint,topic.group,...topic.facts.flat()].join(' ').toLocaleLowerCase('ru').includes(filter));
+  $('topics').innerHTML=groups.map(group=>{
+    const entries=matched.filter(topic=>topic.group===group);
+    if (!entries.length) return '';
+    return '<h2 class="group">'+group+'</h2>'+entries.map(topic=>
+      '<details class="topic" id="topic-'+topic.index+'"><summary>'+esc(topic.title)+'<small>'+esc(topic.hint)+'</small></summary>'+
+      '<div class="inside">'+factsMarkup(topic)+
+      '<div class="row"><button data-learn="'+topic.index+'">Карточки по теме</button></div></div></details>').join('');
+  }).join('') || '<p class="panel">По этому запросу тем нет.</p>';
+  document.querySelectorAll('[data-learn]').forEach(button=>button.addEventListener('click',()=>{
+    $('repeat').value='all';
+    setMode('cards',topics[Number(button.dataset.learn)].questions);
+    $('cards').querySelector('button')?.focus();
+  }));
+}
+
+function setMode(next,deck){
+  mode=next;
+  storeValue(viewKey,{mode,group:$('group').value});
+  for (const button of modeButtons){
+    const active=button.dataset.mode===mode;
+    button.classList.toggle('active',active);
+    if(active) button.setAttribute('aria-current','page');
+    else button.removeAttribute('aria-current');
+    $(button.dataset.mode).hidden=!active;
+  }
+  $('filterLabel').hidden=mode!=='read';
+  $('repeatLabel').hidden=mode!=='cards';
+  if(mode==='read') renderNotes();
+  if(mode==='cards') startCards(deck);
+  if(mode==='test') renderTest();
+}
+
+function startCards(deck){
+  const kind=$('repeat').value;
+  cardQueue=deck || selectedTopics().flatMap(topic=>topic.questions).filter(q=>
+    kind==='all' || (kind==='again'?marks[q.id]==='again':marks[q.id]!=='known'));
+  cardIndex=0;
+  shown=false;
+  renderCard();
+}
+
+function renderCard(){
+  const section=$('cards');
+  const card=cardQueue[cardIndex];
+  if(!card){
+    section.innerHTML='<div class="panel"><h2>'+ (cardQueue.length?'Набор пройден':'В этом наборе пока пусто') +'</h2>'+
+      '<p class="more">Выбери набор выше или повтори карточки, которые отметила.</p><div class="row"><button id="reviewCards">Повторить отмеченные</button><button id="allCards">Все карточки</button></div></div>';
+    $('reviewCards').onclick=()=>{ $('repeat').value='again';startCards(); };
+    $('allCards').onclick=()=>{ $('repeat').value='all';startCards(); };
+    return;
+  }
+  section.innerHTML='<div class="panel"><small>'+esc(topics[card.topic].title)+' · '+(cardIndex+1)+' / '+cardQueue.length+'</small>'+
+    '<h2 class="question">'+esc(card.question)+'</h2>'+
+    (shown?'<p class="answer" tabindex="-1">'+esc(card.options[0])+'</p><div class="row"><button id="again">Повторить позже</button><button id="known" class="primary">Знаю</button></div>':
+    '<p class="sub">Сначала ответь вслух или про себя.</p><div class="row"><button class="primary" id="show">Показать ответ</button></div>')+'</div>';
+  if (!shown){
+    $('show').onclick=()=>{shown=true;renderCard();section.querySelector('.answer').focus();};
+    return;
+  }
+  for(const rating of ['again','known']){
+    $(rating).onclick=()=>{
+      marks[card.id]=rating;
+      storeValue(storageKey,marks);
+      cardIndex++;
+      shown=false;
+      progress();
+      renderCard();
+      section.querySelector('button')?.focus();
+    };
+  }
+}
+
+function startTest(questions){
+  testRun={items:shuffled(questions),index:0,missed:[],choice:null,options:null};
+  saveTest();
+  renderTest();
+  $('test').querySelector('button')?.focus();
+}
+function renderTest(){
+  const section=$('test');
+  if(!testRun){
+    const bank=selectedTopics().flatMap(t=>t.questions);
+    const mixed=$('group').value?bank:groups.flatMap(group=>
+      shuffled(bank.filter(q=>topics[q.topic].group===group)).slice(0,4));
+    section.innerHTML='<div class="panel"><h2>Самопроверка</h2><p class="more">После ответа появится правильный вариант. В конце можно ещё раз пройти вопросы с ошибками.</p>'+
+      '<div class="row">'+(mixed.length<bank.length?'<button id="quick" class="primary">Короткий тест · '+mixed.length+'</button>':'')+
+      '<button id="full" class="primary">Все вопросы · '+bank.length+'</button></div></div>';
+    if ($('quick')) $('quick').onclick=()=>startTest(mixed);
+    $('full').onclick=()=>startTest(bank);
+    return;
+  }
+  const {index,items,missed,choice}=testRun;
+  const q=items[index];
+  if(!q){
+    section.innerHTML='<div class="panel"><h2>Верно '+(items.length-missed.length)+' из '+items.length+'</h2>'+
+      (missed.length?'<p class="more">Темы для повторения: '+[...new Set(missed.map(x=>topics[x.topic].title))].map(esc).join(', ')+'.</p>':
+      '<p class="more">Попробуй ещё раз ответить на вопросы открыто, в режиме карточек.</p>')+
+      '<div class="row">'+(missed.length?'<button class="primary" id="retry">Повторить ошибки · '+missed.length+'</button>':'')+
+      '<button id="newTest">Выбрать новый тест</button></div></div>';
+    if($('retry')) $('retry').onclick=()=>startTest(missed);
+    $('newTest').onclick=()=>{testRun=null;saveTest();renderTest();$('test').querySelector('button').focus();};
+    return;
+  }
+  if(!testRun.options){testRun.options=shuffled(q.options);saveTest();}
+  const answered=choice!==null;
+  section.innerHTML='<div class="panel"><small>'+esc(topics[q.topic].title)+' · '+(index+1)+' / '+items.length+'</small>'+
+    '<h2 class="question">'+esc(q.question)+'</h2><div class="options">'+
+    testRun.options.map((option,i)=>'<button data-option="'+i+'"'+(answered?' disabled':'')+
+      ' class="'+(answered?(option===q.options[0]?'correct':option===choice?'wrong':''):'')+'">'+esc(option)+'</button>').join('')+
+    '</div>'+(answered?'<div class="feedback" role="status" tabindex="-1"><strong>'+(choice===q.options[0]?'Верно':'Правильный ответ')+
+      '</strong>'+esc(q.options[0])+'</div><div class="row"><button class="primary" id="next">'+
+      (index+1===items.length?'Показать результат':'Следующий вопрос')+'</button></div>':'')+'</div>';
+  section.querySelectorAll('[data-option]').forEach(button=>{
+    button.onclick=()=>{
+      testRun.choice=testRun.options[Number(button.dataset.option)];
+      if(testRun.choice!==q.options[0]) testRun.missed.push(q);
+      saveTest();
+      renderTest();
+      section.querySelector('.feedback').focus();
+    };
+  });
+  if(answered) $('next').onclick=()=>{
+    testRun.index++;
+    testRun.choice=null;
+    testRun.options=null;
+    saveTest();
+    renderTest();
+    section.querySelector('button')?.focus();
+  };
+}
+
+function printEdition(){
+  const heading='<h1>Налоги и налогообложение</h1><p>Конспект по налогам за 2026 год. Прочитай тему, затем ответь на вопросы по памяти. Ключ начинается с отдельной страницы.</p><p><a href="#pdf-questions">Вопросы</a> · <a href="#pdf-key">Ответы</a> · <a href="#pdf-sources">Источники</a></p>';
+  const reading=groups.map(group=>'<h2>'+group+'</h2>'+topics.filter(t=>t.group===group).map(t=>
+    '<h3>'+esc(t.title)+'</h3><p class="print-hint"><strong>'+esc(t.hint)+'</strong> · фото '+esc(t.photos)+'</p>'+factsMarkup(t)).join('')).join('');
+  const questions='<h2 class="new-page" id="pdf-questions">Самопроверка</h2><p>Ответь без конспекта. Отметь вопросы, к которым нужно вернуться.</p><ol class="question-list">'+
+    all.map(q=>'<li>'+esc(q.question)+'</li>').join('')+'</ol>';
+  const key='<h2 class="new-page" id="pdf-key">Ответы</h2><ol>'+all.map(q=>'<li>'+esc(q.options[0])+'</li>').join('')+'</ol>';
+  $('print').innerHTML=heading+reading+'<h2>Что уточнено по записям</h2>'+correctionMarkup()+questions+key+'<h2 id="pdf-sources">Источники ФНС</h2>'+sourceMarkup();
+}
+
+$('group').innerHTML='<option value="">Все разделы</option>'+groups.map(g=>'<option>'+g+'</option>').join('');
+$('group').onchange=()=>{testRun=null;saveTest();setMode(mode);};
+$('filter').oninput=renderNotes;
+$('repeat').onchange=()=>startCards();
+modeButtons.forEach(button=>button.onclick=()=>{if(mode!==button.dataset.mode){setMode(button.dataset.mode);window.scrollTo(0,0);}});
+$('corrections').innerHTML=correctionMarkup();
+$('sources').innerHTML=sourceMarkup();
+let startingMode='read';
+try{
+  const view=JSON.parse(localStorage.getItem(viewKey) || 'null');
+  if(view && groups.includes(view.group)) $('group').value=view.group;
+  if(view && ['read','cards','test'].includes(view.mode)) startingMode=view.mode;
+}catch{}
+testRun=restoreTest();
+progress();
+setMode(startingMode);
+printEdition();
+</script>
+</html>
